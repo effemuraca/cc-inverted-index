@@ -1,0 +1,9 @@
+exec_timestamp,test_id,variant,target_size_mb,actual_size_mb,num_files,computation_time_s,total_time_s,unique_words,output_path,status
+20250712_164205,NP1,bucket_merge,32,23.82988166809082,19,7.728,7.873850584030151,87013,/home/hadoop/project-nonparallel/results/test_NP1_32MB_20250712_164157.txt,SUCCESS
+20250712_164220,NP2,bucket_merge,64,70.98951053619385,6,15.0162,15.151184558868408,74179,/home/hadoop/project-nonparallel/results/test_NP2_64MB_20250712_164205.txt,SUCCESS
+20250712_164245,NP3,bucket_merge,128,130.20537281036377,6,24.4748,24.61419153213501,83549,/home/hadoop/project-nonparallel/results/test_NP3_128MB_20250712_164220.txt,SUCCESS
+20250712_164431,NP4,bucket_merge,200,697.8006467819214,16,105.7662,105.93160033226013,87141,/home/hadoop/project-nonparallel/results/test_NP4_200MB_20250712_164245.txt,SUCCESS
+20250712_164517,NP5,bucket_merge,256,266.0474548339844,6,45.7429,45.89565873146057,84838,/home/hadoop/project-nonparallel/results/test_NP5_256MB_20250712_164431.txt,SUCCESS
+20250712_164636,NP6,bucket_merge,512,520.1422729492188,6,78.8744,79.02792024612427,86739,/home/hadoop/project-nonparallel/results/test_NP6_512MB_20250712_164517.txt,SUCCESS
+20250712_164909,NP7,bucket_merge,1024,1034.479525566101,6,152.5379,152.69168853759766,86849,/home/hadoop/project-nonparallel/results/test_NP7_1024MB_20250712_164636.txt,SUCCESS
+20250712_165357,NP8,bucket_merge,2048,2062.0408658981323,6,288.6469,288.81386733055115,87099,/home/hadoop/project-nonparallel/results/test_NP8_2048MB_20250712_164909.txt,SUCCESS
